@@ -1,0 +1,7 @@
+# AI Engineering — Assignments (Scaler School of Technology, 2028-A)
+
+One repository for all AI Engineering course assignments. Each assignment is in its own folder with its own README, `.env.example`, tests and screenshots. Never commit real API keys.
+
+| # | Assignment | Folder |
+| --- | --- | --- |
+| W1-01 | AI Customer Support Assistant | [01-customer-support](01-customer-support) |
