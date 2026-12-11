@@ -1,0 +1,18 @@
+indexes on messages: [{"_id":1},{"conversationId":1,"createdAt":1,"_id":1}]
+PASS  fresh ID, successful first turn => 1 conversation + 2 messages  -> {"conv":1,"msgs":2}
+PASS  second turn same ID => same metadata, 4 messages, history used  -> {"conv":1,"msgs":4} reply: You prefer JavaScript!
+PASS  original title retained (first prompt, truncated to 100)  -> "My preferred language is JavaScript. Just reply OK."
+PASS  different ID => none of A's messages in context  -> I don't have that information yet! We haven't talked about your favorite coding language in our conv
+PASS  list conversations: titles correct, most recently updated first  -> [{"id":"w3p-B","title":"Which language do I prefer?"},{"id":"w3p-A","title":"My preferred language is JavaS"}]
+PASS  read existing conversation: ordered messages (user/assistant alternating)  -> user:My preferred language is JavaS | assistant:OK! | user:Which language do I prefer? | assistant:You prefer JavaScript!
+PASS  unknown conversation => 404
+PASS  invalid id => 400
+PASS  missing conversationId => 400
+PASS  blank prompt => 400
+PASS  too-long id => 400
+PASS  provider failure => 502 and no new successful turn written (still 4 messages)  -> {"conv":1,"msgs":4}
+PASS  provider failure on a new ID => 502 and no conversation created
+PASS  database unavailable => controlled HTTP 500, no false success  -> Database error. Nothing was saved.
+PASS  database unavailable on list => 500
+
+(w3p-A has 4 messages in MongoDB. Restart the main server and run api-run2.mjs)

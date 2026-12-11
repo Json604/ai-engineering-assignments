@@ -1,0 +1,3 @@
+MongoDB connected
+Persistent tutor API on http://localhost:8005
+[trace] stage=db-history id=w3p-A sends 6 message(s): system:"You are a friendly, patient coding tutor for beg..." | user:"My preferred language is JavaScript. Just reply ..." | assistant:"OK!" | user:"Which language do I prefer?" | assistant:"You prefer JavaScript!" | user:"Print hello in my preferred language, one line o..."

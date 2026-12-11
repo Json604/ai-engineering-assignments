@@ -1,0 +1,2 @@
+PASS  after server restart, the same ID uses stored history and now has 6 messages  -> Here is how you print "hello" in JavaScript: ```javascript console.log("hello"); ```
+PASS  GET messages after restart returns 6 ordered messages
