@@ -1,0 +1,13 @@
+# Terminal log: normal server (port 3003, valid Tavily key)
+Career research assistant listening on http://localhost:3003
+[trace] 1 search call(s): {"query":"Backend Developer fresher jobs India required skills 2025"}
+[trace] 1 search call(s): {"query":"Frontend Developer fresher jobs Bengaluru skills required 2025"}
+[trace] 1 search call(s): {"query":"Full Stack Developer fresher jobs India required skills 2025"}
+[trace] 1 search call(s): {"query":"Backend Developer 1 year experience jobs Germany required skills Spring Boot Java"}
+
+# Terminal log: failure-simulation server (port 3103, deliberately invalid Tavily key)
+# (Node printed the full Response object twice; shortened here to the key facts)
+Career research assistant listening on http://localhost:3103
+Response { status: 401, statusText: 'Unauthorized', ... url: 'https://api.tavily.com/search' }
+Response { status: 401, statusText: 'Unauthorized', ... url: 'https://api.tavily.com/search' }
+[trace] 2 search call(s): {"query":"Backend Developer fresher jobs India required skills 2025"} | {"query":"Nodejs backend developer fresher jobs India requirements"}
