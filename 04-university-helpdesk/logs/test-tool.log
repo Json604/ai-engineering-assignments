@@ -1,0 +1,10 @@
+1) valid topic:
+[tool] get_university_information called with topic="  Library "
+[tool] -> The library is open from 8 AM to 10 PM.
+   The library is open from 8 AM to 10 PM.
+2) unknown topic:
+[tool] get_university_information called with topic="hostel wifi password"
+[tool] -> NOT_FOUND: no university information is stored for the topic "hostel wifi password". Available topics: attendance, examination, fees, library, assignments, scholarship.
+   NOT_FOUND: no university information is stored for the topic "hostel wifi password". Available topics: attendance, examination, fees, library, assignments, scholarship.
+3) invalid argument type (topic: 123) should fail validation:
+   validation error as expected: Received tool input did not match expected schema

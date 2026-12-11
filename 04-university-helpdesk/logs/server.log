@@ -1,0 +1,25 @@
+University helpdesk listening on http://localhost:3004
+[tool] get_university_information called with topic="library"
+[tool] -> The library is open from 8 AM to 10 PM.
+[trace] prompt="Can I enter the library at 9 PM?" -> 1 tool call(s): library
+[tool] get_university_information called with topic="fees"
+[tool] -> The semester fee payment deadline is December 5.
+[trace] prompt="When must I pay fees?" -> 1 tool call(s): fees
+[tool] get_university_information called with topic="attendance"
+[tool] -> Students must maintain a minimum attendance of 75%.
+[trace] prompt="Is 70% attendance enough?" -> 1 tool call(s): attendance
+[tool] get_university_information called with topic="examination"
+[tool] -> End-term examinations begin on December 15.
+[tool] get_university_information called with topic="fees"
+[tool] -> The semester fee payment deadline is December 5.
+[trace] prompt="When are exams and fees due?" -> 2 tool call(s): examination, fees
+[trace] prompt="What is the hostel Wi-Fi password?" -> 0 tool call(s): none
+[tool] get_university_information called with topic="scholarship"
+[tool] -> Students with a CGPA above 9 are eligible to apply for a merit scholarship.
+[trace] prompt="Am I guaranteed a scholarship with 9.2 CGPA?" -> 1 tool call(s): scholarship
+[tool] get_university_information called with topic="library"
+[tool] -> The library is open from 8 AM to 10 PM.
+[trace] prompt="What time does the library close?" -> 1 tool call(s): library
+[tool] get_university_information called with topic="assignments"
+[tool] -> Late submissions carry a penalty of 10% per day.
+[trace] prompt="I submitted my assignment 2 days late, how much penalty will I get?" -> 1 tool call(s): assignments
