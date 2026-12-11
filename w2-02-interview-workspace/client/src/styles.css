@@ -1,0 +1,15 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f5f9;color:#1c1f2a}
+header{background:#1c1f2a;color:#fff;padding:12px 24px;display:flex;gap:16px;align-items:center}
+header h1{font-size:18px;margin:0 24px 0 0}
+header button{background:transparent;color:#cfd3e6;border:0;padding:8px 12px;border-radius:6px;cursor:pointer}
+header button.active{background:#3b4cca;color:#fff}
+main{max-width:860px;margin:24px auto;padding:0 16px}
+.panel{background:#fff;border-radius:10px;padding:16px 20px;margin-bottom:16px;box-shadow:0 1px 3px #0001}
+label{display:block;margin:10px 0;font-weight:600}
+input,select,textarea{display:block;width:100%;box-sizing:border-box;padding:8px;margin-top:4px;border:1px solid #c8cbe0;border-radius:6px;font:inherit}
+button.primary,form button{background:#3b4cca;color:#fff;border:0;padding:9px 16px;border-radius:6px;cursor:pointer;margin-top:8px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.error{background:#fde8e8;color:#9b1c1c;padding:10px;border-radius:6px;margin:10px 0}
+.ok{background:#e6f6ea;color:#14532d;padding:10px;border-radius:6px;margin:10px 0}
+pre{white-space:pre-wrap;word-wrap:break-word;font:inherit;background:#f7f8fc;padding:10px;border-radius:6px}
+small{color:#5b6075}

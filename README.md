@@ -11,3 +11,4 @@ One repository for all AI Engineering course assignments. Each assignment is in 
 | W1-05 | AI Smart Expense Assistant | [05-expense-assistant](05-expense-assistant) |
 | W1-06 | AI Shopping Advisor and Market Comparison Agent | [06-shopping-advisor](06-shopping-advisor) |
 | W2-01 | Personalized AI Study Plan Generator (StudyPilot extension) | [study-pilot-ai](study-pilot-ai/docs/week2-01/README.md) |
+| W2-02 | AI Interview Preparation Workspace (MERN) | [w2-02-interview-workspace](w2-02-interview-workspace/README.md) |

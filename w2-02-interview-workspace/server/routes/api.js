@@ -1,0 +1,11 @@
+import { Router } from "express";
+import { createProfile, listProfiles, listReviews, listPracticeSets } from "../controllers/profiles.js";
+import { generatePractice, reviewAnswer } from "../controllers/practice.js";
+const r = Router();
+r.post("/profiles", createProfile);
+r.get("/profiles", listProfiles);
+r.get("/profiles/:id/reviews", listReviews);
+r.get("/profiles/:id/practice", listPracticeSets);
+r.post("/practice/generate", generatePractice);
+r.post("/practice/review", reviewAnswer);
+export default r;
