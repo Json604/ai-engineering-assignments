@@ -18,6 +18,6 @@ One repository for all AI Engineering course assignments. Each assignment is in 
 | W3-03 | Persistent AI Conversation History (MongoDB) | [w3-03-persistent-history](w3-03-persistent-history/README.md) |
 
 ## Notes for reviewers
-- **Evidence:** Week 1 folders have response screenshots (`screenshots/`) and terminal logs (`logs/`). Week 2 and Week 3 folders keep sanitized request/response output, seed logs and server logs under `docs/` (the course checklist accepts "screenshots or sanitized request/response evidence"); W3-02 also has a browser print (`docs/ui-chat-A-after-switching-back.pdf`).
+- **Evidence:** Week 1 folders have response screenshots (`screenshots/`), the saved terminal output (`test-output.txt`) and the test requests (`test-requests.sh`). Week 2 and Week 3 folders keep sanitized request/response output, seed logs and server logs under `docs/` (the course checklist accepts "screenshots or sanitized request/response evidence"); W3-02 also has a browser print (`docs/ui-chat-A-after-switching-back.pdf`).
 - **Database (Week 2–3):** the apps read `MONGO_URI` from `.env` (see each `.env.example`). They were tested against a **local MongoDB with synthetic data** (`mongodb://127.0.0.1:27018/...`), as the course asks for a local, single-user classroom app. To use MongoDB Atlas instead, put your Atlas connection string in `MONGO_URI`; no code change is needed.
 - **Secrets:** `.env` files are git-ignored; only `.env.example` placeholders are committed.
