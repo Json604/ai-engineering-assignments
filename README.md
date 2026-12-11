@@ -5,3 +5,4 @@ One repository for all AI Engineering course assignments. Each assignment is in 
 | # | Assignment | Folder |
 | --- | --- | --- |
 | W1-01 | AI Customer Support Assistant | [01-customer-support](01-customer-support) |
+| W1-02 | AI Interview Feedback System | [02-interview-feedback](02-interview-feedback) |
