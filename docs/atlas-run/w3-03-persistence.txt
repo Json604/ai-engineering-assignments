@@ -1,0 +1,3 @@
+after-run1 connected to host: ac-1ohjd4a-shard-00-00.uqskc3w.mongodb.net | database: tutor-history | collections: {"conversations":2,"messages":6}
+# restarting the main server (data must come back from Atlas)
+after-run2 connected to host: ac-1ohjd4a-shard-00-00.uqskc3w.mongodb.net | database: tutor-history | collections: {"conversations":2,"messages":8}

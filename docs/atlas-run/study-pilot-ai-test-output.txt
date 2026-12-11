@@ -1,0 +1,18 @@
+# study-pilot-ai against MongoDB Atlas  (Fri Dec 11 21:11:13 IST 2026)
+PASS  date maths: deadline today = 1 day
+PASS  preview: 4 days ahead => 5 days, 7.5 h  -> HTTP 200 days=5 availableHours=7.5
+      plan excerpt: StudyPlan: React W2-01 main | Target Deadline: 2026-12-15 | Total Available Hours: 7.5 hours (5 Days @ 1.5 hours/day) | Student Proficiency: Beginner | Priority Topics:
+PASS  preview/regenerate create no StudyPlan documents  -> plans in DB = 0
+PASS  confirm saves exactly one ai plan with the right goalId  -> HTTP 201, plans in DB = 1
+PASS  bonus: duplicate confirm => 409, still one plan  -> HTTP 409
+PASS  goal edited after preview => 409, nothing saved  -> HTTP 409: The goal changed after this preview. Please generate a fresh preview.
+PASS  deadline today => one-day plan  -> days=1 hours=1.5
+PASS  past deadline => 400  -> Study goal deadline has already passed
+PASS  deadline > 30 days => 400  -> AI plans support up to 30 days; this goal has 46
+PASS  invalid id => 400  -> A valid goalId is required
+PASS  unknown id => 404  -> Study goal not found
+PASS  blank approved text => 400  -> generatedPlan must not be blank
+PASS  text over 50,000 chars => 400  -> generatedPlan must be at most 50000 characters
+PASS  empty model answer => 502; no plan created  -> HTTP 502
+
+Cleaned up test goals/plans (the demo seed goal is kept).

@@ -1,0 +1,4 @@
+LangChain Gemini model initialized: gemini-2.5-flash
+MongoDB connected: study-pilot-ai
+API listening on 8101
+Provider failure (preview): AI returned an empty study plan

@@ -1,0 +1,5 @@
+
+## Data in Atlas after the tests
+after-tests connected to host: ac-1ohjd4a-shard-00-02.uqskc3w.mongodb.net | database: interview-workspace | collections: {"interviewprofiles":2,"practicesets":3,"answerreviews":4}
+## After restarting the server
+after-restart connected to host: ac-1ohjd4a-shard-00-00.uqskc3w.mongodb.net | database: interview-workspace | collections: {"interviewprofiles":2,"practicesets":3,"answerreviews":4}

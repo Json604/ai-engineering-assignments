@@ -1,0 +1,5 @@
+
+## Data in Atlas after the tests
+after-tests connected to host: ac-1ohjd4a-shard-00-01.uqskc3w.mongodb.net | database: study-pilot-ai | collections: {"studygoals":1,"studyplans":0}
+## After restarting the server
+after-restart connected to host: ac-1ohjd4a-shard-00-02.uqskc3w.mongodb.net | database: study-pilot-ai | collections: {"studygoals":1,"studyplans":0}
