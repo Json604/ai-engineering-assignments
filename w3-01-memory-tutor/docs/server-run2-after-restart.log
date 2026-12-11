@@ -1,0 +1,2 @@
+Memory tutor API on http://localhost:8004
+[trace] stage=3-map sends 2 message(s): system:"You are a friendly, patient coding tutor for beg..." | user:"Which language do I prefer?"

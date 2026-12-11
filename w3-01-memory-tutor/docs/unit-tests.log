@@ -1,0 +1,19 @@
+
+> w3-01-memory-tutor@1.0.0 test
+> node --test src/test/*.test.js
+
+✔ unseen ID has empty history (0.947875ms)
+✔ appendTurn stores user then assistant in order (0.098667ms)
+✔ histories are isolated per conversation (0.067542ms)
+✔ getHistory returns a copy (mutating it does not change the store) (0.037166ms)
+✔ clear removes only the selected conversation; reuse starts empty (0.051916ms)
+✔ ID validation: 1-100 letters, digits, hyphen, underscore (0.083125ms)
+✔ prompt validation (0.043792ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.939458

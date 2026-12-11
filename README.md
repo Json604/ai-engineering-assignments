@@ -13,3 +13,4 @@ One repository for all AI Engineering course assignments. Each assignment is in 
 | W2-01 | Personalized AI Study Plan Generator (StudyPilot extension) | [study-pilot-ai](study-pilot-ai/docs/week2-01/README.md) |
 | W2-02 | AI Interview Preparation Workspace (MERN) | [w2-02-interview-workspace](w2-02-interview-workspace/README.md) |
 | W2-03 | AI Project Submission Review Dashboard (MERN) | [w2-03-submission-review](w2-03-submission-review/README.md) |
+| W3-01 | Memory-Enabled Coding Tutor | [w3-01-memory-tutor](w3-01-memory-tutor/README.md) |

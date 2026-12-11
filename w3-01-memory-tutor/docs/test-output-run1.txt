@@ -1,0 +1,26 @@
+== Stage 1: stateless (system + current prompt only) ==
+PASS  stateless: follow-up does NOT recall the language  -> I don't have that information yet! We haven't talked about your favorite coding language yet. Which programmin
+
+== Stage 2: ONE global array (unsafe demo) ==
+PASS  array: user TWO's request succeeds, but the server trace shows it carried user ONE's messages (4 messages sent, see [trace] stage=2 in server log)  -> I do not have that information, since we haven't chatted before! If you let me know which programming language
+
+== Stage 3: Map keyed by conversationId (final) ==
+PASS  chat A recalls JavaScript  -> You prefer JavaScript!
+PASS  chat B recalls Python, not A's JavaScript  -> You prefer Python!
+PASS  'simplify the previous example' uses the previous assistant message  -> Let's make it even simpler! Here is an arrow function version that does the exact same thing in fewer lines: `
+PASS  clear chat A => 204
+PASS  after clearing, chat A has no previous history  -> I don't have that information yet! We haven't talked about your favorite coding language yet. Which programmin
+PASS  chat B unaffected by clearing A  -> You prefer Python!
+
+== Validation and failures ==
+PASS  missing conversationId => 400  -> conversationId must be 1-100 letters, digits, hyphens or underscores
+PASS  empty prompt => 400  -> prompt must be a non-blank string up to 2000 characters
+PASS  invalid ID characters => 400  -> conversationId must be 1-100 letters, digits, hyphens or underscores
+PASS  ID longer than 100 => 400  -> conversationId must be 1-100 letters, digits, hyphens or underscores
+PASS  prompt not a string => 400  -> prompt must be a non-blank string up to 2000 characters
+PASS  clear with invalid ID => 400
+PASS  provider failure => 502  -> The tutor could not answer right now. Please try again.
+PASS  repeat failure still 502 (no partial state)
+PASS  history intact after failures elsewhere; only successful turns stored  -> You asked me to remember the word **PINEAPPLE**!
+
+(restart-A and chat-B are now in RAM; restart the server and run api-run2.mjs)
