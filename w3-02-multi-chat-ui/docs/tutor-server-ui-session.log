@@ -1,0 +1,5 @@
+Memory tutor API on http://localhost:8004
+[trace] stage=3-map id=d646486d-22b0-4226-a1a1-20c9bc482a7e sends 2 message(s): system:"You are a friendly, patient coding tutor for beg..." | user:"My preferred language is JavaScript. Just reply ..."
+[trace] stage=3-map id=d646486d-22b0-4226-a1a1-20c9bc482a7e sends 4 message(s): system:"You are a friendly, patient coding tutor for beg..." | user:"My preferred language is JavaScript. Just reply ..." | assistant:"OK!" | user:"Which language do I prefer?"
+[trace] stage=3-map id=36c91fd7-bd3b-4299-ba61-ea570363e18d sends 2 message(s): system:"You are a friendly, patient coding tutor for beg..." | user:"Which language do I prefer?"
+[trace] stage=3-map id=d646486d-22b0-4226-a1a1-20c9bc482a7e sends 6 message(s): system:"You are a friendly, patient coding tutor for beg..." | user:"My preferred language is JavaScript. Just reply ..." | assistant:"OK!" | user:"Which language do I prefer?" | assistant:"You prefer JavaScript!" | user:"Print hello in my preferred language, one line o..."

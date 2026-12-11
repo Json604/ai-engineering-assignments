@@ -39,7 +39,7 @@ router.post("/chat", async (req, res) => {
   const current = { role: "user", content: prompt.trim() };
   try {
     // system + matching history + current prompt, in chronological order. The current prompt is NOT in the stored history yet, so it appears exactly once.
-    const response = await askTutor("3-map", [system, ...getHistory(conversationId), current]);
+    const response = await askTutor("3-map", [system, ...getHistory(conversationId), current], conversationId);
     appendTurn(conversationId, current.content, response); // stored only after success
     return res.status(200).json({ conversationId, response });
   } catch (err) { return failed(res, err); }

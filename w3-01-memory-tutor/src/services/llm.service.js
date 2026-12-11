@@ -11,8 +11,8 @@ const preview = (s) => (s.length > 48 ? s.slice(0, 48) + "..." : s).replace(/\s+
 
 // messages: [{ role: "system" | "user" | "assistant", content }] in chronological order.
 // Logs a sanitized trace (roles + short previews of SYNTHETIC test text; never credentials) so the model input at each stage can be compared.
-export async function askTutor(stage, messages) {
-  console.log(`[trace] stage=${stage} sends ${messages.length} message(s): ` + messages.map((m) => `${m.role}:"${preview(m.content)}"`).join(" | "));
+export async function askTutor(stage, messages, conversationId = "-") {
+  console.log(`[trace] stage=${stage} id=${conversationId} sends ${messages.length} message(s): ` + messages.map((m) => `${m.role}:"${preview(m.content)}"`).join(" | "));
   try {
     if (process.env.LLM_TEST_MODE === "error") throw new Error("Simulated provider failure");
     const result = process.env.LLM_TEST_MODE === "empty" ? { text: "" } : await model.invoke(messages);
