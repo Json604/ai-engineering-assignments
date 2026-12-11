@@ -10,3 +10,4 @@ One repository for all AI Engineering course assignments. Each assignment is in 
 | W1-04 | AI University Helpdesk Agent | [04-university-helpdesk](04-university-helpdesk) |
 | W1-05 | AI Smart Expense Assistant | [05-expense-assistant](05-expense-assistant) |
 | W1-06 | AI Shopping Advisor and Market Comparison Agent | [06-shopping-advisor](06-shopping-advisor) |
+| W2-01 | Personalized AI Study Plan Generator (StudyPilot extension) | [study-pilot-ai](study-pilot-ai/docs/week2-01/README.md) |
