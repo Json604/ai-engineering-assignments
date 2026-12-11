@@ -1,0 +1,45 @@
+### 1. Price of MacBook Air
+Request: {"prompt":"What is the price of MacBook Air?"}
+{"response":"**Store data**\n- **Product:** MacBook Air\n- **Price:** ₹90,000\n- **RAM:** 16GB\n- **Stock:** In stock (3 units available)\n\n**My recommendation**\nThe MacBook Air is currently available in our store for ₹90,000 with 16GB of RAM. If you are looking for a reliable, lightweight laptop with strong performance, this is a great choice and is ready for immediate purchase."}
+HTTP 200
+
+### 2. Laptops <= 60000
+Request: {"prompt":"Show laptops under or equal to INR 60000."}
+{"response":"**Store data:**\n\nHere are the laptops available in our store priced at or below INR 60,000:\n\n1. **Lenovo IdeaPad**\n   - **Price:** INR 45,000\n   - **RAM:** 8GB\n   - **Stock:** In stock (8 available)\n\n2. **ASUS Vivobook**\n   - **Price:** INR 55,000\n   - **RAM:** 16GB\n   - **Stock:** In stock (5 available)\n\n3. **Dell Inspiron**\n   - **Price:** INR 60,000\n   - **RAM:** 16GB\n   - **Stock:** **Out of stock** (0 available — *not immediately purchasable*)\n\n---\n\n**My recommendation:**\nIf you need an immediate purchase with solid specs, the **ASUS Vivobook** is a great choice at INR 55,000, offering 16GB of RAM well within your budget."}
+HTTP 200
+
+### 3. Is Dell Inspiron available
+Request: {"prompt":"Is Dell Inspiron available?"}
+{"response":"**Store data**\n- **Dell Inspiron** is currently **OUT OF STOCK** (stock count: 0) and is not available for immediate purchase."}
+HTTP 200
+
+### 4. Recommend available 16GB laptop
+Request: {"prompt":"Recommend an available 16GB laptop within INR 60000."}
+{"response":"**Store data**\nBased on our store catalog, we have two 16GB laptops under INR 60,000:\n1. **ASUS Vivobook** – Price: INR 55,000 | RAM: 16GB | **In stock** (5 available)\n2. **Dell Inspiron** – Price: INR 60,000 | RAM: 16GB | **Out of stock** (0 available)\n\n**External findings (web search)**\n*Not requested / not performed as this is a routine store query.*\n\n**My recommendation**\nI recommend the **ASUS Vivobook** for INR 55,000. It meets your requirements (16GB RAM and under INR 60,000) and is currently in stock and ready to purchase. (The Dell Inspiron fits the price and RAM criteria as well, but unfortunately, it is currently out of stock.)"}
+HTTP 200
+
+### 5. Compare ASUS Vivobook with online prices
+Request: {"prompt":"Compare ASUS Vivobook with online prices."}
+{"response":"### Store data\n- **Product:** ASUS Vivobook\n- **Category:** Laptop\n- **RAM:** 16GB\n- **Price:** ₹55,000\n- **Stock:** 5 units (In stock)\n\n---\n\n### External findings (web search)\nOnline retail prices and official starting prices for various configurations of the ASUS Vivobook lineup across platforms like Flipkart, Amazon, and the ASUS E-shop generally range from roughly ₹30,000 for entry-level models (such as Vivobook Go variants) up to ₹75,000+ for newer 2025/2026 iterations and higher-end S-series OLED models. \n\n*(Note: Because exact processor, screen size, and precise model configurations can vary widely online, direct comparisons are approximate and not strictly like-for-like.)*\n\nSources: [Smartprix](https://us.smartprix.com/bytes/asus-zenbook-and-vivobook-2026-lineup-now-available-in-india), [ASUS India E-shop](https://www.asus.com/in/content/eshop-everyday-laptops), [The Indian Express](https://indianexpress.com/article/technology/laptops/asus-vivobook-zenbook-gaming-v16-laptop-launch-price-9833862/lite)\n\n---\n\n### My recommendation\nOur store offers the ASUS Vivobook with 16GB of RAM for ₹55,000, and we currently have 5 units in stock. This sits competitively against standard online retail pricing for 16GB configurations. If you are looking for immediate availability and a strong mid-range price point, purchasing it directly from our store is a great option."}
+HTTP 200
+
+### 6. Laptop and accessories within 60000
+Request: {"prompt":"I need a laptop and accessories (a mouse and a keyboard) within INR 60000 in total. What do you suggest?"}
+{"response":"**Store data**\n\nHere are the available products in our store matching your budget of INR 60,000 (note: the Dell Inspiron is currently out of stock):\n\n*   **Laptops:**\n    *   *Lenovo IdeaPad*: INR 45,000 (8GB RAM, 8 in stock)\n    *   *ASUS Vivobook*: INR 55,000 (16GB RAM, 5 in stock)\n    *   *Dell Inspiron*: INR 60,000 (16GB RAM, 0 stock - **Out of stock**)\n*   **Accessories:**\n    *   *Logitech Mouse*: INR 1,500 (20 in stock)\n    *   *Mechanical Keyboard*: INR 3,500 (12 in stock)\n\n**My recommendation**\n\nDepending on how much of your INR 60,000 budget you'd like to use, I suggest two options:\n\n1.  **Maximum Performance Option (Exactly INR 60,000):**\n    *   ASUS Vivobook (INR 55,000) + Logitech Mouse (INR 1,500) + Mechanical Keyboard (INR 3,500)\n    *   *Total Bundle Price:* **INR 60,000**\n    *   *Why:* This gives you 16GB of RAM for better multitasking and future-proofing, using your exact maximum budget while keeping all items fully in stock.\n\n2.  **Budget-Friendly Option (INR 50,000):**\n    *   Lenovo IdeaPad (INR 45,000) + Logitech Mouse (INR 1,500) + Mechanical Keyboard (INR 3,500)\n    *   *Total Bundle Price:* **INR 50,000** (leaves you INR 10,000 under budget)\n    *   *Why:* Great if you want to save some money and 8GB of RAM is sufficient for your daily needs."}
+HTTP 200
+
+### 7. General knowledge
+Request: {"prompt":"What is an operating system?"}
+{"response":"An **operating system (OS)** is the core software that manages a computer's hardware and software resources, providing common services for computer programs. \n\nKey functions of an operating system include:\n* **Hardware Management:** Controlling and coordinating hardware components like the CPU, memory, storage devices, and input/output peripherals.\n* **Process Management:** Allocating memory and CPU time to different running applications (multitasking).\n* **File System Management:** Organizing, reading, and writing files and data on storage drives.\n* **User Interface:** Providing a way for users to interact with the device, either through a Graphical User Interface (GUI) like Windows/macOS or a Command Line Interface (CLI) like Linux terminals.\n* **Security:** Protecting system resources and user data through access controls and user accounts.\n\nCommon examples include Microsoft Windows, Apple macOS, Linux, Android, and iOS."}
+HTTP 200
+
+### 8. Bonus: bundle total
+Request: {"prompt":"How much would an ASUS Vivobook plus a Logitech Mouse plus a Mechanical Keyboard cost together, and does it fit INR 60000?"}
+{"response":"**Store data:**\n- **ASUS Vivobook:** ₹55,000 (In stock, 16GB RAM)\n- **Logitech Mouse:** ₹1,500 (In stock)\n- **Mechanical Keyboard:** ₹3,500 (In stock)\n\n**External findings (web search):**\n*(Not required for this query, as all requested items are available in the store catalogue.)*\n\n**My recommendation:**\n- **Total Combined Cost:** ₹60,000\n- **Budget Check (INR 60,000):** Yes, the bundle fits exactly within your budget of ₹60,000. All items are currently in stock and ready for purchase."}
+HTTP 200
+
+### 9. Empty prompt (expect 400)
+Request: {"prompt":"   "}
+{"error":"prompt must be a non-empty string"}
+HTTP 400
+

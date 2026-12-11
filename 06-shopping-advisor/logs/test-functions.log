@@ -1,0 +1,8 @@
+business-rule checks passed
+ laptops <= 60000       : Lenovo IdeaPad (in stock), ASUS Vivobook (in stock), Dell Inspiron (OUT OF STOCK)
+ 16GB laptops <= 60000  : ASUS Vivobook (in stock), Dell Inspiron (OUT OF STOCK)
+ bundle ASUS+mouse+kbd  : {"total":60000,"withinBudget":true}
+ bundle MacBook+2 mice  : {"total":93000,"withinBudget":false,"difference":-3000}
+ tool rejected invalid input {"category":"laptop","maxPrice":-5}
+ tool rejected invalid input {"category":"laptop","minRamGB":"lots"}
+ tool rejected invalid input {"maxPrice":100}
