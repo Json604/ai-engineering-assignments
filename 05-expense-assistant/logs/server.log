@@ -1,0 +1,27 @@
+Smart expense assistant listening on http://localhost:3005
+[tool] get_total_expenses input={} -> {"totalSpent":13500,"currency":"INR","numberOfExpenses":10}
+[trace] prompt="How much have I spent?" -> tools: get_total_expenses
+[tool] get_category_expenses input={"category":"food"} -> {"found":true,"category":"food","totalSpent":2200,"currency":"INR","numberOfExpenses":3}
+[trace] prompt="How much did I spend on food?" -> tools: get_category_expenses
+[tool] get_expense_breakdown input={} -> {"currency":"INR","byCategory":{"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800},"highestCategory":{"category":"shopping","totalSpent":5500},"total":13500}
+[trace] prompt="Which category is highest?" -> tools: get_expense_breakdown
+[tool] get_budget_status input={} -> {"currency":"INR","monthlyBudget":20000,"totalSpent":13500,"remaining":6500,"overBudget":false}
+[trace] prompt="How much budget remains?" -> tools: get_budget_status
+[tool] get_budget_status input={"proposedAmount":8000} -> {"currency":"INR","monthlyBudget":20000,"totalSpent":13500,"remaining":6500,"overBudget":false,"proposedAmount":8000,"remainingAfterProposed":-1500,"proposedFitsBudget":false,"exceedsBudgetBy":1500}
+[trace] prompt="Can I spend another INR 8,000?" -> tools: get_budget_status
+[tool] get_expense_breakdown input={} -> {"currency":"INR","byCategory":{"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800},"highestCategory":{"category":"shopping","totalSpent":5500},"total":13500}
+[trace] prompt="How can I reduce expenses?" -> tools: get_expense_breakdown
+[tool] get_category_expenses input={"category":"rent"} -> {"found":false,"category":"rent","message":"No recorded expenses for category \"rent\".","knownCategories":["food","travel","shopping","entertainment","utilities"]}
+[trace] prompt="How much did I spend on rent?" -> tools: get_category_expenses
+[tool] get_expense_breakdown input={} -> {"currency":"INR","byCategory":{"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800},"highestCategory":{"category":"shopping","totalSpent":5500},"total":13500}
+[tool] get_budget_status input={} -> {"currency":"INR","monthlyBudget":20000,"totalSpent":13500,"remaining":6500,"overBudget":false}
+[trace] prompt="Where am I spending the most money and how much budget is left?" -> tools: get_expense_breakdown, get_budget_status
+[tool] add_expense input={"category":"food","amount":500} -> {"added":false,"error":"NOT_AUTHORIZED: the user has not explicitly authorized changing expense data. Ask the user to confirm, then they must resend the request with authorizeChanges=true."}
+[trace] prompt="Add an expense of 500 for food." -> tools: add_expense
+[tool] add_expense input={"category":"food","amount":500} -> {"added":true,"expense":{"id":11,"category":"food","amount":500},"note":"Stored in memory only; it resets when the server restarts."}
+[trace] prompt="Add an expense of 500 for food." -> tools: add_expense
+[tool] get_total_expenses input={} -> {"totalSpent":14000,"currency":"INR","numberOfExpenses":11}
+[tool] get_category_expenses input={"category":"food"} -> {"found":true,"category":"food","totalSpent":2700,"currency":"INR","numberOfExpenses":4}
+[trace] prompt="How much have I spent in total and on food?" -> tools: get_total_expenses, get_category_expenses
+[tool] add_expense input={"category":"travel","amount":-300} -> {"added":false,"error":"INVALID_AMOUNT: amount must be a positive, finite number."}
+[trace] prompt="Add an expense of -300 for travel." -> tools: add_expense

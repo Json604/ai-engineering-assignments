@@ -8,3 +8,4 @@ One repository for all AI Engineering course assignments. Each assignment is in 
 | W1-02 | AI Interview Feedback System | [02-interview-feedback](02-interview-feedback) |
 | W1-03 | AI Career Research Assistant | [03-career-research](03-career-research) |
 | W1-04 | AI University Helpdesk Agent | [04-university-helpdesk](04-university-helpdesk) |
+| W1-05 | AI Smart Expense Assistant | [05-expense-assistant](05-expense-assistant) |

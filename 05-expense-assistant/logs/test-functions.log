@@ -1,0 +1,6 @@
+All calculation checks passed:
+ total = 13500 | remaining = 6500
+ breakdown = {"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800}
+ unknown category 'rent' -> {"found":false,"category":"rent","message":"No recorded expenses for category \"rent\".","knownCategories":["food","travel","shopping","entertainment","utilities"]}
+ INR 8000 purchase -> {"currency":"INR","monthlyBudget":20000,"totalSpent":13500,"remaining":6500,"overBudget":false,"proposedAmount":8000,"remainingAfterProposed":-1500,"proposedFitsBudget":false,"exceedsBudgetBy":1500}
+ add_expense without authorization / with -5 / with Infinity -> all refused

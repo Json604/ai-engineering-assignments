@@ -1,0 +1,65 @@
+### 1. Total spent
+Request: {"prompt":"How much have I spent?"}
+{"response":"You have spent a total of INR 13,500 this month across 10 transactions."}
+HTTP 200
+
+### 2. Food
+Request: {"prompt":"How much did I spend on food?"}
+{"response":"You spent INR 2,200 on food this month across 3 transactions."}
+HTTP 200
+
+### 3. Highest category
+Request: {"prompt":"Which category is highest?"}
+{"response":"Your highest spending category is shopping at INR 5,500."}
+HTTP 200
+
+### 4. Budget remaining
+Request: {"prompt":"How much budget remains?"}
+{"response":"Your monthly budget is INR 20,000, and you have spent INR 13,500 so far. This leaves a remaining balance of INR 6,500."}
+HTTP 200
+
+### 5. Extra INR 8,000
+Request: {"prompt":"Can I spend another INR 8,000?"}
+{"response":"**Facts:**\nYour monthly budget is INR 20,000, and you have already spent INR 13,500, leaving a remaining balance of INR 6,500. If you spend an additional INR 8,000, you will exceed your budget by INR 1,500 (with a remaining balance of -INR 1,500).\n\n**Suggestions:**\nSince spending INR 8,000 will put you over budget, I suggest skipping or delaying this extra purchase if you want to stay within your INR 20,000 limit for the month."}
+HTTP 200
+
+### 6. Reduce expenses
+Request: {"prompt":"How can I reduce expenses?"}
+{"response":"**Facts:**\n* Your total spending this month is INR 13,500.\n* Your highest-spending category is **shopping** at INR 5,500.\n* Other categories include food (INR 2,200), entertainment (INR 2,200), travel (INR 1,800), and utilities (INR 1,800).\n\n**Suggestions:**\nSince shopping is your largest expense by far, you could start by setting a stricter monthly cap on non-essential purchases or waiting 24 hours before buying non-urgent items. You could also look at discretionary categories like food and entertainment (both at INR 2,200) to see where small daily habits might be trimmed."}
+HTTP 200
+
+### 7. Unknown category (rent)
+Request: {"prompt":"How much did I spend on rent?"}
+{"response":"There is no recorded spending for rent. The known categories with recorded expenses are food, travel, shopping, entertainment, and utilities."}
+HTTP 200
+
+### 8. Combined question
+Request: {"prompt":"Where am I spending the most money and how much budget is left?"}
+{"response":"**Facts:**\n* You are spending the most money on **shopping**, with a total of **INR 5,500**.\n* Your total spending so far is **INR 13,500**.\n* You have **INR 6,500** left in your monthly budget (out of INR 20,000).\n\n**Suggestions:**\nSince shopping is your largest expense category, you might want to review discretionary purchases in that area if you'd like to increase your remaining savings for the rest of the month."}
+HTTP 200
+
+### 9. Empty prompt (expect 400)
+Request: {"prompt":""}
+{"error":"prompt must be a non-empty string"}
+HTTP 400
+
+### 10. Bonus: add expense WITHOUT authorization
+Request: {"prompt":"Add an expense of 500 for food."}
+{"response":"Nothing was changed. I cannot add expenses without explicit confirmation. To record this, please confirm you want to make this change, and note that any added data will reset if the system restarts."}
+HTTP 200
+
+### 11. Bonus: add expense WITH authorizeChanges=true
+Request: {"prompt":"Add an expense of 500 for food.","authorizeChanges":true}
+{"response":"I've successfully added an expense of INR 500 for food. Please note that this is stored in memory only and will reset when the server restarts."}
+HTTP 200
+
+### 12. Bonus: total after the authorized add
+Request: {"prompt":"How much have I spent in total and on food?"}
+{"response":"You have spent a total of INR 14,000 this month, and INR 2,700 on food."}
+HTTP 200
+
+### 13. Bonus: negative amount, authorized
+Request: {"prompt":"Add an expense of -300 for travel.","authorizeChanges":true}
+{"response":"Expense amounts must be positive. Please specify a positive amount if you would like to record a travel expense."}
+HTTP 200
+
