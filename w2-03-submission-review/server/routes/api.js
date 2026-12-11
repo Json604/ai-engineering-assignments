@@ -1,0 +1,13 @@
+import { Router } from "express";
+import { createRubric, listRubrics } from "../controllers/rubrics.js";
+import { createSubmission, listSubmissions } from "../controllers/submissions.js";
+import { generateDraft, listReviews, approveReview } from "../controllers/reviews.js";
+const r = Router();
+r.post("/rubrics", createRubric);
+r.get("/rubrics", listRubrics);
+r.post("/submissions", createSubmission);
+r.get("/submissions", listSubmissions);
+r.post("/submissions/:id/reviews", generateDraft);
+r.get("/submissions/:id/reviews", listReviews);
+r.patch("/reviews/:id/approve", approveReview);
+export default r;

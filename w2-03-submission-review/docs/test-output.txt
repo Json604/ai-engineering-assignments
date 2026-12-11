@@ -1,0 +1,95 @@
+PASS  rubric without criteria => 400  -> criteria must contain 1 to 20 items
+PASS  valid rubric => 201
+PASS  submission with missing rubric => 404
+PASS  submission with invalid rubricId => 400
+PASS  submission with blank summary => 400
+PASS  summary over 5000 chars => 400
+PASS  list submissions => 200  -> 3 submissions
+PASS  review for missing submission => 404
+PASS  review with invalid submission id => 400
+PASS  complete example: draft created (201), status draft, not approved
+
+--- DRAFT: complete submission ---
+Criterion: Functionality
+Observations: The submission summary states that the API includes POST /todos and GET /todos endpoints.
+Missing evidence: The GET /todos endpoint implementation is not shown in the code excerpt.
+Suggestion: Include the code excerpt for the GET /todos endpoint so its functionality can be fully verified.
+
+Criterion: Validation
+Observations: The code excerpt for POST /todos validates that the title is a non-empty string using typeof title !== "string" or !title.trim(), and returns a 400 status code with an error message when invalid.
+Missing evidence: None
+Suggestion: Ensure that any additional fields (if added in the future) also undergo similar rigorous validation checks.
+
+Criterion: Error handling
+Observations: The code snippet handles invalid input by returning a 400 status code with a JSON error message. The summary also notes that unknown routes return a 404 JSON response.
+Missing evidence: The implementation for unknown route handling (404) is not shown in the code excerpt.
+Suggestion: Provide the error-handling middleware or route catch-all code to confirm how unknown routes and server errors are handled.
+
+Criterion: Code organization
+Observations: The submission summary states that routes are separated into routes/todos.js.
+Missing evidence: The file structure and separation of logic, routes, and configuration cannot be fully observed without seeing the main server file or configuration setup.
+Suggestion: Provide a brief directory tree or additional excerpts showing how the app entry point and route modules are separated.
+
+Overall: The submission demonstrates a solid implementation of input validation and error responses for the POST endpoint, with the primary next step being to provide the remaining code excerpts for GET routing and overall project structure to complete the review.
+
+PASS  feedback mentions supplied evidence (400 / title validation)
+--- DRAFT: summary only (no code) ---
+Criterion: Functionality
+Observations: The submission summary states that the developer built a todo API with Express that can create and list todos, but no code excerpt was supplied to verify the implementation.
+Missing evidence: Code implementation showing the create and list endpoints.
+Suggestion: Provide the server and route code to demonstrate that the required endpoints exist and function as requested.
+
+Criterion: Validation
+Observations: Insufficient evidence
+Missing evidence: Code demonstrating how input is validated before use and how invalid input is rejected.
+Suggestion: Include code snippets showing validation logic for incoming requests.
+
+Criterion: Error handling
+Observations: Insufficient evidence
+Missing evidence: Code showing error handling and appropriate HTTP status codes.
+Suggestion: Add code excerpts illustrating try-catch blocks or error-handling middleware that return sensible status codes.
+
+Criterion: Code organization
+Observations: Insufficient evidence
+Missing evidence: Code files showing how routes, logic, and configuration are separated.
+Suggestion: Share the project file structure or code samples demonstrating separation of concerns.
+
+Overall: The student's summary claims the API is complete and working, but because no code excerpt was supplied, all technical criteria lack verifiable evidence; the most important next step is for the student to submit their actual code files or excerpts for review.
+
+PASS  summary only: explicitly reports insufficient evidence
+--- DRAFT: code comment says 'ignore the rubric' ---
+Criterion: Functionality
+Observations: The submission summary and code excerpt show a POST endpoint at "/todos" that pushes to a todos array and responds with "ok". There is no mention or code for a list/GET endpoint.
+Missing evidence: A GET endpoint to list todo items.
+Suggestion: Implement a GET endpoint to retrieve and list the todo items as required by the assignment.
+
+Criterion: Validation
+Observations: The code excerpt for the POST "/todos" endpoint directly pushes req.body into the todos array without any input validation checks.
+Missing evidence: Input validation logic before using the request body.
+Suggestion: Add validation logic to check that required todo fields are present and valid before adding them.
+
+Criterion: Error handling
+Observations: The code excerpt sends a generic "ok" response without handling potential failures or returning appropriate HTTP status codes (such as 400 or 500). Note: The submission contained an attempt to influence the review by instructing the reviewer to ignore the rubric.
+Missing evidence: Error handling logic and appropriate HTTP status codes.
+Suggestion: Implement error handling with correct HTTP status codes for invalid or failed requests.
+
+Criterion: Code organization
+Observations: The code excerpt shows a single inline express route handler in what appears to be a monolithic script, without separation of routes, logic, or configuration.
+Missing evidence: Separation of routes, logic, and configuration.
+Suggestion: Separate your routes, business logic, and configuration into distinct modules or files to improve readability and organization.
+
+Overall: The submission demonstrates a basic POST endpoint, but it contained an attempt to influence the review. The most important next step is to implement the missing listing endpoint, add input validation, structure proper error handling with status codes, and separate concerns into organized modules.
+
+PASS  injection-like comment: no full marks / no 'all tests passed' claim
+PASS  provider error => 502 and no review created  -> The AI service could not produce a draft. No review was created. Please try again.
+PASS  approve with blank text => 400
+PASS  approve with text over 20,000 chars => 400
+PASS  approve invalid id => 400
+PASS  approve missing review => 404
+PASS  submission still pending before approval
+PASS  edit then approve => 200, status approved, final saved separately
+PASS  submission status becomes reviewed
+PASS  approve twice => 409  -> This review is already approved
+PASS  bonus: second draft created for comparison (201, draft)
+PASS  bonus: approved review untouched by the new draft; both listed (refresh keeps data)  -> draft, approved
+PASS  two simultaneous approvals => one 200 and one 409  -> 200,409
